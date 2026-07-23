@@ -765,14 +765,7 @@ HTML_TEMPLATE = """
             <span>Vision Studio & ALPR</span>
         </div>
 
-        <div class="tab-switcher">
-            <button class="tab-btn active" id="tabInspector" onclick="switchMainTab('inspector')">
-                <i class="fa-solid fa-crosshairs"></i> Visual Inspector
-            </button>
-            <button class="tab-btn" id="tabApi" onclick="switchMainTab('api')">
-                <i class="fa-solid fa-code"></i> API Payload & Code
-            </button>
-        </div>
+        <!-- Navbar Brand Header -->
 
         <div class="nav-meta">
             <div class="status-chip">
@@ -988,30 +981,6 @@ HTML_TEMPLATE = """
                 </div>
 
             </div>
-
-            <!-- API Payload Tab View -->
-            <div id="apiView" class="api-view">
-                <div class="section-header" style="margin-bottom: 1rem;">
-                    <span>cURL / Python Integration Example</span>
-                </div>
-
-                <div style="font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 0.5rem;">Python Video & ALPR Execution Script:</div>
-                <pre><code>from ultralytics import YOLO
-
-# Load pretrained YOLO model
-model = YOLO("yolov8n.pt")
-
-# Predict on image or video file
-results = model.predict(source="vehicle.jpg", conf=0.25)
-</code></pre>
-
-                <div style="font-size: 0.8rem; color: var(--text-secondary); margin-top: 1.5rem; margin-bottom: 0.5rem;">Latest JSON Output Payload:</div>
-                <pre><code id="jsonPayload">{
-  "status": "idle",
-  "message": "Run detection to inspect response JSON payload"
-}</code></pre>
-            </div>
-
         </main>
 
     </div>
