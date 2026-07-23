@@ -93,7 +93,7 @@ HTML_TEMPLATE = """
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ultralytics Vision Studio - Object Detection & ALPR Workbench</title>
+    <title>Vision Studio - Object Detection & ALPR Workbench</title>
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -762,7 +762,7 @@ HTML_TEMPLATE = """
             <div class="brand-icon">
                 <i class="fa-solid fa-cube"></i>
             </div>
-            <span>Ultralytics Vision Studio & ALPR</span>
+            <span>Vision Studio & ALPR</span>
         </div>
 
         <div class="tab-switcher">
