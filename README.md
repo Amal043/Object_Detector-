@@ -1,6 +1,6 @@
 # 👁️ Vision Studio - AI Object Detector & ALPR
 
-A state-of-the-art **Computer Vision & Automatic License Plate Recognition (ALPR) Workbench** powered by **Ultralytics YOLOv8**, **PyTorch**, and **EasyOCR**. 
+A state-of-the-art **Computer Vision & Automatic License Plate Recognition (ALPR) Workbench** powered by **Ultralytics YOLOv8**, **PyTorch**, and **EasyOCR**.
 
 Features an interactive dark-mode SaaS Web Dashboard for real-time object detection across images, video files, and live webcam streams with license plate text recognition.
 
@@ -22,6 +22,7 @@ Features an interactive dark-mode SaaS Web Dashboard for real-time object detect
 ## 🚀 Quick Start
 
 ### 1. Installation
+
 Clone the repository and install dependencies:
 
 ```bash
@@ -33,6 +34,7 @@ pip install -r requirements.txt
 ```
 
 ### 2. Run Local Web Studio
+
 Launch the local web server:
 
 ```bash
@@ -47,6 +49,7 @@ Open your browser and navigate to:
 ## 🛠️ CLI & Python Usage
 
 ### Python API
+
 ```python
 from ultralytics import YOLO
 
@@ -59,6 +62,7 @@ results[0].show()
 ```
 
 ### Command Line (CLI)
+
 ```bash
 # Image Object Detection
 yolo predict model=yolov8n.pt source='input.jpg'
@@ -82,4 +86,5 @@ yolo predict model=yolov8n.pt source=0
 ---
 
 ## 📄 License
+
 Released under the MIT License.
