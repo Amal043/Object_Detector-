@@ -92,6 +92,10 @@ def index():
 
 @app.route('/predict', methods=['POST'])
 def predict():
+    """
+    Executes real-time YOLOv8 object detection and ALPR license plate recognition
+    on uploaded image or sample URL payload.
+    """
     start_time = time.time()
     try:
         conf_thresh = float(request.form.get('conf', 0.25))
